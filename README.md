@@ -19,8 +19,4 @@ Analyze unemployment rate data using Python.
 ## Dataset
 Unemployment in India.csv
 
-## Run
-```bash
-pip install -r requirements.txt
-python unemployment_analysis.py
 
