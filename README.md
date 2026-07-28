@@ -13,8 +13,7 @@ Analyze unemployment rate data using Python.
 - Data Cleaning
 - Exploratory Data Analysis
 - Trend Visualization
-- COVID-19 Impact Analysis
-- Policy Insights
+- format in all types
 
 ## Dataset
 Unemployment in India.csv
